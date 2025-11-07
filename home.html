@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Services Hero Section</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1;
+            color: #333;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 4rem;
+        }
+        
+        .logo h2 {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-left: 2rem;
+        }
+        
+        .nav-item {
+            display: flex;
+            list-style: none;
+            gap: 1rem;
+        }
+        
+        .nav-item a {
+            color: black;
+            text-decoration: none;
+            padding: 1rem .5rem;
+        }
+        
+        .navbar username {
+            justify-content: right;
+            font-weight: bold;
+            border-radius: 12px;
+        }
+        
+        .username a {
+            font-size: 1.6rem;
+            margin-right: 3rem;
+            color: rgb(56, 240, 240);
+            border: 2px solid rgb(192, 237, 237);
+            background-color: rgb(217, 240, 240);
+            text-decoration: none;
+        }
+        
+        .left-div {
+            flex-basis: 50%;
+        }
+        
+        .left-div h1 {
+            color: black;
+            font-size: 4rem;
+            text-align: left;
+            margin-top: 6rem;
+            margin-left: 5rem;
+        }
+        
+        .left-div h2 {
+            color: blue;
+            font-size: 4rem;
+            text-align: left;
+            margin-top: 1rem;
+            margin-left: 5rem;
+        }
+        
+        .left-div p {
+            color: rgb(123, 118, 118);
+            margin-top: 16px;
+            text-align: left;
+            margin-left: 5rem;
+            font-size: 1rem;
+        }
+        
+        .cta-button {
+            padding: 1rem 2rem;
+            background-color: blue;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: inline-block;
+            margin-left: 5rem;
+            margin-top: 2rem;
+        }
+        
+        .cta-button:hover {
+            background-color: blue;
+            transform: translateY(-2px);
+        }
+        
+        .right-div img {
+            width: 450px;
+            height: 450px;
+            margin-top: -30rem;
+            margin-left: 50rem;
+            text-align: right;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h2>Logo</h2>
+        </div>
+        <ul class="nav-item">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#aboutus">About Us</a></li>
+            <li><a href="#contactus">Contact Us</a></li>
+        </ul>
+        <div class="username">
+            <a href="#usernme">Username</a>
+        </div>
+    </nav>
+    <hero-section>
+        <div class="left-div">
+            <h1>Revitalize Your <br> Clothes with Expert </h1>
+            <h2>Laundry Services!</h2>
+            <p>
+                From premium dry cleaning to swift wash and fold, we <br> deliver care and convenience. Schedule a pickup and <br> rediscover the freshness of your clothes today!
+            </p>
+            <a href="#services" class="cta-button">Book a service today!</a>
+        </div>
+        <div class="right-div">
+            <img src="https://static.vecteezy.com/system/resources/previews/026/721/193/non_2x/washing-machine-and-laundry-laundry-sticker-png.png" alt="">
+    </hero-section>
+</body>
+
+</html>
