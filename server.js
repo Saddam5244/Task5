@@ -1,6 +1,6 @@
  const http = require('http');
 
-
+ 
  const PORT = 3000;
 
  http.createServer((req, res) => {
@@ -391,13 +391,9 @@
             `)
          return res.end();
      }
-
      //    404 not found for any other path
-
      res.writeHead(404, { 'content-type': 'text/html;' });
      res.end(`<html><body><h1>404 Not Found</h1><p>The requested URL was not found on this server. </p></body></html>`)
-
-
 
  }).listen(PORT, () => {
      console.log(`Server is up and running - http://localhost:${PORT}`)
